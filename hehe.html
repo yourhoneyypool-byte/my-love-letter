@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Babyy 🤍</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  background: linear-gradient(160deg, #ffeef6, #fffafc);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* Envelope button */
+.envelope {
+  background: linear-gradient(180deg, #fff, #ffe3ec);
+  border: 3px solid #ffafcc;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(255, 170, 190, 0.4);
+  width: 350px;
+  height: 220px;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.envelope:hover {
+  transform: scale(1.05);
+}
+
+.envelope::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 175px solid transparent;
+  border-right: 175px solid transparent;
+  border-bottom: 110px solid #ffbcd4;
+  top: 0;
+  left: 0;
+  border-radius: 15px 15px 0 0;
+}
+
+.envelope h1 {
+  position: absolute;
+  bottom: 40px;
+  width: 100%;
+  text-align: center;
+  color: #ff7da8;
+  font-family: 'Pacifico', cursive;
+  font-size: 22px;
+}
+
+.envelope p {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: #b5738c;
+  font-size: 14px;
+}
+
+/* Letter part */
+.letter-container {
+  position: relative;
+  width: 700px;
+  height: 400px;
+  display: none;
+  animation: fadeIn 1.5s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.letter {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  border: 2px solid #ffc0cb;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(255, 160, 180, 0.3);
+  padding: 40px 60px;
+  position: relative;
+  overflow-y: auto;
+  white-space: pre-line;
+}
+
+.letter::before {
+  content: "💌";
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 30px;
+}
+
+.letter h2 {
+  text-align: center;
+  color: #ff82a9;
+  font-family: 'Pacifico', cursive;
+  margin-bottom: 20px;
+}
+
+.letter p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #444;
+  text-align: justify;
+}
+
+/* Animation flap open */
+.opening {
+  animation: openFlap 1.2s ease forwards;
+}
+
+@keyframes openFlap {
+  0% { transform: rotateX(0deg); }
+  100% { transform: rotateX(180deg); }
+}
+</style>
+</head>
+<body>
+
+<!-- ENVELOPE -->
+<div class="envelope" id="envelope" onclick="openLetter()">
+  <h1>To my Musyriff 🤍</h1>
+  <p>(tap to open)</p>
+</div>
+
+<!-- LETTER -->
+<div class="letter-container" id="letterBox">
+  <div class="letter">
+    <h2>To My Musyriff 🤍</h2>
+    <p>
+    You’re my first love. the first person who made me feel what real love actually is. i’ve never loved anyone this deeply before, and i don’t think i ever will. i’ve never felt this kind of warmth, comfort, and connection with any other guy, only you. from the moment i met you, everything started to feel different. suddenly, love didn’t feel like just a word anymore. it felt like you.
+
+i’m so grateful that i met you. you came into my life so unexpectedly, yet you became one of the most beautiful blessings i’ve ever had. you taught me what it means to be patient, to understand, to care, and to love sincerely. you showed me that love isn’t always perfect, but it’s worth fighting for.
+
+i love you so much ayangg. i really do. sometimes i don’t even know how to explain it, it’s just there, strong and real. i love your voice, your smile, your laugh, your patience, your kindness, your presence. i love how you always try to make things right, how you still treat me softly even when we argue, how you still stay when you could’ve left.
+
+no matter what happens, i’ll always stay with you. no matter how hard things get, i’ll always choose you. because no one can ever replace you. no one can make me feel the way you do. no one can ever take your place in my heart. you’re my one and only, my person, my home.
+
+your personality is one of the main reasons i fell so hard for you. you’re gentle, understanding, funny, smart, and caring in your own way. you have this warmth that makes people feel safe around you and that’s something rare. you make me feel calm, even in my worst days. you make me feel loved without even having to say a word. that’s how special you are to me.
+
+and god, you’re so handsome. every time i look at you, i can’t help but smile. your eyes, your smile, your hair, your whole vibe, everything about you is just so perfect. you don’t even have to try, yet you still manage to look so good every single time. even when you’re just being your simple self, you still make my heart race.
+
+thank you for being mine, for staying, for trying, for loving me in your own way. thank you for existing. you’re the best part of my life, babyy. i’ll always love you, endlessly and sincerely. you’ll always be the one i choose, over and over again, my favorite person, my comfort, and my forever 🤍
+    </p>
+  </div>
+</div>
+
+<script>
+function openLetter() {
+  const envelope = document.getElementById("envelope");
+  envelope.classList.add("opening");
+
+  setTimeout(() => {
+    envelope.style.display = "none";
+    document.getElementById("letterBox").style.display = "block";
+  }, 1000); // delay to simulate opening animation
+}
+</script>
+
+</body>
+</html>
